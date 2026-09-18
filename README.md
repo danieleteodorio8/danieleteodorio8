@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá!  Eu sou Daniele Teodorio
 
-<!--
-**danieleteodorio8/danieleteodorio8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Estudante de **Administração na UFBA** e **Gestão da Tecnologia da Informação na UCSal**.
 
-Here are some ideas to get you started:
+Tenho interesse em utilizar **dados e tecnologia para apoiar decisões e solucionar problemas de negócios**, unindo minha formação em Administração aos conhecimentos em Tecnologia da Informação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Áreas de interesse
+
+-  Análise de Dados
+-  Inteligência Artificial
+-  Automação
+-  Finanças
+
+##  Atualmente estudando
+
+- Power BI
+- Python
+- SQL
+- Análise de Dados
+- Inteligência Artificial e Automação
+
+##  Projetos
+
+Neste GitHub compartilho projetos e estudos relacionados a **dados, tecnologia e negócios**.
+
+Em breve, novos projetos por aqui! 
