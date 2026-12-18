@@ -1,6 +1,7 @@
 # Olá!  Eu sou Daniele Teodorio
 
  Estudante de **Administração na UFBA** e **Gestão da Tecnologia da Informação na UCSal**.
+ Técnica em Administração- IFNMG
 
 Tenho interesse em utilizar **dados e tecnologia para apoiar decisões e solucionar problemas de negócios**, unindo minha formação em Administração aos conhecimentos em Tecnologia da Informação.
 
